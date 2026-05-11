@@ -6,11 +6,6 @@ proj2-cblas-opt1
 proj2-cblas-opt2
 *.o
 
-# Timing/report outputs
-result.txt
-results.txt
-*.docx
-
 # Editor/OS files
 *~
 .DS_Store

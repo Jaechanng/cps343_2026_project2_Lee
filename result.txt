@@ -1,0 +1,52 @@
+Project 2 timing results
+Trials per run: 5
+
+0.0014232 : 5 trials with 1 threads : ./proj2-forloops /home/cps343/matrix/A-100x100.dat
+0.0009496 : 5 trials with 2 threads : ./proj2-forloops /home/cps343/matrix/A-100x100.dat
+0.0008116 : 5 trials with 4 threads : ./proj2-forloops /home/cps343/matrix/A-100x100.dat
+0.0434228 : 5 trials with 1 threads : ./proj2-forloops /home/cps343/matrix/A-500x500.dat
+0.0212062 : 5 trials with 2 threads : ./proj2-forloops /home/cps343/matrix/A-500x500.dat
+0.0111938 : 5 trials with 4 threads : ./proj2-forloops /home/cps343/matrix/A-500x500.dat
+0.221658 : 5 trials with 1 threads : ./proj2-forloops /home/cps343/matrix/A-1000x1000.dat
+0.114394 : 5 trials with 2 threads : ./proj2-forloops /home/cps343/matrix/A-1000x1000.dat
+0.064034 : 5 trials with 4 threads : ./proj2-forloops /home/cps343/matrix/A-1000x1000.dat
+0.0014322 : 5 trials with 1 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-100x100.dat
+0.000936 : 5 trials with 2 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-100x100.dat
+0.0008068 : 5 trials with 4 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-100x100.dat
+0.04312 : 5 trials with 1 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-500x500.dat
+0.0207836 : 5 trials with 2 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-500x500.dat
+0.010723 : 5 trials with 4 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-500x500.dat
+0.217968 : 5 trials with 1 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.110487 : 5 trials with 2 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.0604006 : 5 trials with 4 threads : ./proj2-forloops-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.0014758 : 5 trials with 1 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-100x100.dat
+0.0010088 : 5 trials with 2 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-100x100.dat
+0.0009596 : 5 trials with 4 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-100x100.dat
+0.043679 : 5 trials with 1 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-500x500.dat
+0.0207214 : 5 trials with 2 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-500x500.dat
+0.0105802 : 5 trials with 4 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-500x500.dat
+0.214492 : 5 trials with 1 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.120586 : 5 trials with 2 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.0588518 : 5 trials with 4 threads : ./proj2-cblas-opt1 /home/cps343/matrix/A-1000x1000.dat
+0.0014626 : 5 trials with 1 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-100x100.dat
+0.0008888 : 5 trials with 2 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-100x100.dat
+0.0007288 : 5 trials with 4 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-100x100.dat
+0.0451812 : 5 trials with 1 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-500x500.dat
+0.0205136 : 5 trials with 2 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-500x500.dat
+0.010812 : 5 trials with 4 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-500x500.dat
+0.222391 : 5 trials with 1 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-1000x1000.dat
+0.135467 : 5 trials with 2 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-1000x1000.dat
+0.0572706 : 5 trials with 4 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-1000x1000.dat
+0.0014302 : 5 trials with 1 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-100x100.dat
+0.0009336 : 5 trials with 2 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-100x100.dat
+0.000957 : 5 trials with 4 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-100x100.dat
+0.043918 : 5 trials with 1 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-500x500.dat
+0.0212878 : 5 trials with 2 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-500x500.dat
+0.0109486 : 5 trials with 4 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-500x500.dat
+0.208484 : 5 trials with 1 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-1000x1000.dat
+0.10648 : 5 trials with 2 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-1000x1000.dat
+0.0567196 : 5 trials with 4 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-1000x1000.dat
+
+Option 2 uneven thread tests
+0.0142158 : 5 trials with 3 threads : ./proj2-forloops-opt2 /home/cps343/matrix/A-500x500.dat
+0.0141194 : 5 trials with 3 threads : ./proj2-cblas-opt2 /home/cps343/matrix/A-500x500.dat
